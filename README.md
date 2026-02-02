@@ -2,7 +2,7 @@
 <h1 align="center">I'm interested in Studying<img src="https://c.tenor.com/jdSvLgTHCQkAAAAi/tkthao219-bubududu.gif" width=30>, Implementing <img src="https://c.tenor.com/whgQwNlVvNkAAAAi/xero-code.gif" width=30>, Exploring <img src="https://c.tenor.com/bgfU3WsoVMwAAAAi/wander-explore-experience-explore.gif" width=30> etc.</h1></div>  
 
 # 💫 About Me:
-🔭 I’m currently working on Javascript<br><br>🌱 I’m currently learning java javascript.<br><br>👯 I’m looking to collaborate on Backend Projects<br><br>👨‍💻 All of my projects are available at GitHub Respositories<br><br>📫 How to reach me: td503134@gmail.com<br><br>
+🔭 I’m currently working on Mlops<br><br>🌱 I’m currently learning java .<br><br>👯 I’m looking to collaborate on Backend Projects<br><br>👨‍💻 All of my projects are available at GitHub Respositories<br><br>📫 How to reach me: td503134@gmail.com<br><br>
 
 
 ## 🌐 Socials:
